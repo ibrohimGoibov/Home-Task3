@@ -1,0 +1,16 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "name": "Ali",
+      "age": "20",
+      "status": false
+    },
+    {
+      "name": "Alijon",
+      "age": "24",
+      "status": true,
+      "id": "2"
+    }
+  ]
+}
